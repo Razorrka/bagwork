@@ -1,0 +1,1 @@
+{ "name": "bagwork", "private": true, "type": "module", "scripts": { "test": "node --test" } }
